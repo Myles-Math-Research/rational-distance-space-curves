@@ -1,6 +1,6 @@
 # 非平面空间曲线上的有理距离
 
-[English](README.md) · [英文预印本](manuscript/paper.pdf) · [论文源文件](manuscript/paper.tex) · [Lean 命题与边界](lean/README.md) · [论文复编](manuscript/BUILD.md)
+[English](README.md) · [英文预印本](manuscript/paper.pdf) · [论文源文件](manuscript/paper.tex) · [Lean 命题与边界](lean/README.md) · [Lean 验收文件](lean/Acceptance.lean) · [论文复编](manuscript/BUILD.md)
 
 三维欧氏空间里，一条几何不可约、非平面的实代数曲线只要含有无限多个两两距离为有理数的点，它的复射影闭包的普通次数就只能是 **5 或 9**。两个次数都能达到。这里给出完整纸面论证及部分 Lean 核验，稿件尚未经同行评审。
 

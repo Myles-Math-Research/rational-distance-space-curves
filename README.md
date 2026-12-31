@@ -1,6 +1,6 @@
 # Rational Distances on Nonplanar Space Curves
 
-[中文](README.zh.md) · [Preprint](manuscript/paper.pdf) · [Proof sources](manuscript/paper.tex) · [Lean statements and scope](lean/README.md) · [Rebuild the PDF](manuscript/BUILD.md)
+[中文](README.zh.md) · [Preprint](manuscript/paper.pdf) · [Proof sources](manuscript/paper.tex) · [Lean statements and scope](lean/README.md) · [Lean acceptance checks](lean/Acceptance.lean) · [Rebuild the PDF](manuscript/BUILD.md)
 
 Which curves in Euclidean three-space contain an infinite set whose pairwise distances are rational? For a geometrically integral nonplanar real algebraic curve, the possible degrees of its complex projective closure are **exactly 5 and 9**. This is a research preprint with a written proof and partial Lean verification.
 
