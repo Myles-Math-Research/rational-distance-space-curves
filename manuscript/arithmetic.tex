@@ -1,0 +1,175 @@
+\section{The marked point and the arithmetic of scale}\label{sec:unit}
+
+In this section we consider either conformal model with any real point
+of the lift chosen as the point at infinity, and with arbitrary positive
+scale. Such models exist for every choice. Inversion centered at the
+selected affine point sends it to infinity and acts linearly in
+homogeneous conformal coordinates (inversion about zero interchanges
+the first and last entries). The real affine curve is parametrized
+bijectively by $\RR$, since the lift embeds, the only real point
+of the quadric outside the affine chart is $o$, and the marked
+parameter may be taken to be $\infty$.
+
+\subsection{An intrinsic parameter}
+
+Use a real parameter with the mark at infinity. Put $n=m-1$, so
+$n=2$ or $4$. Divide the residual form $F$ by its coefficient of
+$s^nt^n$, which is nonzero by immersion at the mark. Denote the
+result by $H$ and the coefficient of $s^n$ in $H(s,t)$ by $h(t)$.
+Thus $h$ is monic. Both $H$ and $h$ are positive on real affine
+arguments, by nonvanishing and the leading term. For some $k>0$,
+\begin{equation}\label{eq:normal}
+   \|p(s)-p(t)\|= k\,\frac{|s-t| H(s,t)}{h(s)h(t)} .
+\end{equation}
+Indeed, evaluating the homogeneous polar identity at the mark
+shows that the first coordinate of $X(t)$ is a nonzero constant
+times $h(t)^2$. The coefficient $k$ is equivalently the limit
+of $\|p(t)-p(0)\|/|t|$ as $t$ tends to infinity.
+
+Translate the parameter to kill the coefficient of $t^{n-1}$ in $h$,
+and rescale it to make $k=1$. We call this the \emph{centered unit
+parameter}. Any two choices differ at most by sign. An automorphism
+of the normalization fixing $\infty$ is affine, the centering fixes the
+translation, and $k=1$ fixes the absolute slope. In this parameter
+$H$ is an isometry invariant up to simultaneous sign change of its
+arguments. Equality of the kernels gives congruence by matching four
+affinely independent points, since distances to these four determine
+any point in space. A dilation of the curve by $\rho>0$ multiplies
+the coefficient of $s^it^j$ in the normalized $H$ by
+$\rho^{2n-i-j}$.
+
+\begin{proposition}\label{prop:rat}
+The model qualifies if and only if the coefficients of $H$ in the
+centered unit parameter are rational. In this event $p(\QQ)$ has
+the maximality property in Theorem~\ref{th:extra}.
+\end{proposition}
+\begin{proof}
+Sufficiency follows from \eqref{eq:normal}. Conversely take the rational
+Gram frame for any infinite rational-distance subset. The normalization
+is $\PP^1$ over $\QQ$ and the mark is rational by uniqueness of its
+preimage. Initially use a rational parameter with that mark at infinity.
+The lift has base-point-free homogeneous coordinates over $\QQ$.
+The polar polynomial divided by $(s-t)^2$ is a rational constant
+times $H^2$, with the constant given by its leading coefficient.
+For an explicit coefficient argument reverse the powers in each
+variable of $H$, then substitute $z,z^{2n+1}$. This encodes the
+coefficients without overlap, even after squaring. The series starts
+with $1$, so each next coefficient is recovered from the corresponding
+coefficient of the square by subtracting the known inner products
+of coefficients and dividing by two. Thus $H$ and $h$ are rational.
+Two distinct finite rational parameters from the given subset now
+give $k\in\QQ$ in \eqref{eq:normal}. The centering and rescaling are
+rational, so the normalized $H$ is rational and every member of
+the subset has rational parameter. Here each affine point lifts
+uniquely, including the initially omitted points, by the embedding.
+
+The centered unit parameter was intrinsic up to sign. Hence all infinite
+rational-distance subsets of this same curve lie in the same $p(\QQ)$.
+By Section~\ref{sec:projection} a point at rational distance from
+infinitely many members of one of them must lie on the curve.
+Adjoining it to that infinite subcollection puts it in $p(\QQ)$ too.
+This proves the remaining assertions of Theorem~\ref{th:extra}.
+\end{proof}
+
+In particular every scaled copy $\rho Q$ qualifies precisely when
+$\rho^2\in\QQ$. In \eqref{eq:Q} the monic factor $h=t^2+1$ is already
+centered, and the change to unit parameter is $t\mapsto \rho t/5$.
+The constant term of the new $h$ is $\rho^2/25$, and all nonzero
+weights $2n-i-j$ in the formula for $H$ are even. Likewise for the
+specific mark in \eqref{eq:P}, $\rho P$ qualifies precisely when
+$\rho^4\in\QQ$. Here $h=t^4+1$ and the change is $t\mapsto\rho t/3$.
+All nonzero weights are multiples of four. For instance scaling $P$
+by $\sqrt[4]{2}$ still works, using a changed rational parameter set.
+
+\subsection{The marks on the degree-ten lift}\label{sec:marked}
+
+\begin{theorem}\label{th:moduli}
+Up to isometry the marked and scaled degree-nine models are indexed by
+\[
+   T,R\ge0,\qquad T+R>0,\qquad b^2=TR,
+\]
+where $b$ and $-b$ are identified. The qualifying ones are exactly
+those with $T,R,b\in\QQ$. Up to similarity the invariant is
+$j=R/T^2$ with $j=\infty$ at $T=0$. The qualifying similarity classes
+are indexed by $\QQ_{\ge0}\cup\{\infty\}$.
+\end{theorem}
+\begin{proof}
+Use the model $F_0$ of \eqref{eq:Fzero}. Every real mark can be
+reached by a rotation of the parameter line. In homogeneous
+coordinates replace each column $(x,1)^t$ by
+\[
+  (x\cos\theta-\sin\theta,\ x\sin\theta+\cos\theta)^t .
+\]
+The new infinity maps to the chosen mark. Write $c=\cos(8\theta)$,
+$s=\sin(8\theta)$ and $z=1-c$. Let $k$ be as in
+\eqref{eq:normal} in this rotated chart. It ranges over all positive
+values by dilation. Define
+\begin{equation}\label{eq:params}
+ T=\frac{k^2 z}{(7+c)^2},\qquad
+ b=\frac{k^3 s(16+z)}{(7+c)^3},\qquad
+ R=\frac{k^4(2-z)(16+z)^2}{(7+c)^4}.
+\end{equation}
+These obey the stated constraints since $s^2=z(2-z)$.
+
+We detail the coefficient computation so the arithmetic test can
+be applied without constructing an isometry. The coefficient matrix
+of eight times the rotated $F_0$ in powers $0,\ldots,4$ is
+\begin{equation}\label{eq:rot}
+ M=\begin{pmatrix}
+ 3c+21&12s&18-18c&-12s&3c+5\\
+ 12s&48-48c&-72s&48c+16&12s\\
+ 18-18c&-72s&108c+84&72s&18-18c\\
+ -12s&48c+16&72s&48-48c&-12s\\
+ 3c+5&12s&18-18c&-12s&3c+21
+ \end{pmatrix}.
+\end{equation}
+This follows by binomial expansion in \eqref{eq:Fzero}, using
+$(\cos\theta+i\sin\theta)^8=c+is$.
+Divide by $M_{44}$, substitute $x/k+s/(7+c)$ for each variable $x$,
+and multiply by $k^8$. The leading column now gives
+\begin{equation}\label{eq:h}
+    h(x)=x^4+36T x^2+16b x+\tfrac43(2R+27T^2).
+\end{equation}
+For completeness, the other coefficients $H_{ij}$, using symmetry,
+are listed in Table~\ref{tab:coeff}. Each can be checked by the rule
+\[
+ H_{ij}=\frac{k^{8-i-j}}{M_{44}}\!
+ \sum_{a=i}^4\sum_{d=j}^4
+ \binom{a}{i}\binom{d}{j} M_{ad}
+ \left(\frac{s}{7+c}\right)^{a+d-i-j}.
+\]
+Substitute $s^2=(1-c)(1+c)$ and collect terms using \eqref{eq:params}.
+
+\begin{table}[ht]
+\centering
+\begin{tabular}{clcl}
+\toprule
+$ij$ & $H_{ij}$ & $ij$ & $H_{ij}$\\
+\midrule
+$33$ & $96T$ & $23$ & $96b$\\
+$13$ & $\tfrac{64}{3}(R-27T^2)$ & $22$ & $16(4R-27T^2)$\\
+$03$ & $-192Tb$ & $12$ & $-1152Tb$\\
+$02$ & $48T(2R+243T^2)$ & $11$ & $128T(2R+243T^2)$\\
+$01$ & $64b(2R+135T^2)$ & $00$ & $16(4R^2+348RT^2+6561T^4)$\\
+\bottomrule
+\end{tabular}
+\caption{The remaining coefficients of the centered degree-nine model.
+The last column and row are specified by \eqref{eq:h}.}
+\label{tab:coeff}
+\end{table}
+
+Thus $h$ determines all three parameters and they determine $H$.
+Reflection reverses $b$. Proposition~\ref{prop:rat} now gives the
+rationality criterion in both directions. Under dilation the three
+weights of $T,b,R$ are $2,3,4$. Hence $j$ is a complete similarity
+invariant, also at either endpoint. For $0<z\le2$ it is
+\[
+        j=\frac{(2-z)(16+z)^2}{z^2},\qquad
+        \frac{dj}{dz}=-\frac{(z-8)^2(z+16)}{z^3}.
+\]
+This ranges from infinity down to zero, with infinity attained at
+the omitted endpoint $z=0$. Varying $k$ then realizes every allowed
+triple up to the sign of $b$. Every rational $j>0$ admits the rational
+choice $(T,b,R)=(j,j^2,j^3)$, and the two endpoints admit
+$(1,0,0)$ and $(0,0,1)$. This proves the classification.
+\end{proof}

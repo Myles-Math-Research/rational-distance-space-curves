@@ -1,0 +1,155 @@
+% AI4Math preprint starter, edition 2.0. Official style, preprint option.
+\documentclass[twoside,11pt]{article}
+\usepackage[preprint]{jmlr2e}
+\usepackage{amsmath}
+\usepackage{booktabs}
+\hypersetup{pdftitle={Rational Distances on Nonplanar Space Curves},pdfauthor={}}
+\ShortHeadings{Rational Distances on Space Curves}{}
+\firstpageno{1}
+\newcommand{\PP}{\mathbb{P}}
+\newcommand{\RR}{\mathbb{R}}
+\newcommand{\CC}{\mathbb{C}}
+\newcommand{\QQ}{\mathbb{Q}}
+\newcommand{\cO}{\mathcal{O}}
+\newcommand{\cL}{\mathcal{L}}
+\newcommand{\cM}{\mathcal{M}}
+\newcommand{\cN}{\mathcal{N}}
+\newcommand{\cQ}{\mathcal{Q}}
+\newcommand{\PGL}{\mathrm{PGL}}
+\newcommand{\rk}{\operatorname{rank}}
+\newcommand{\tr}{\operatorname{tr}}
+\newcommand{\divs}{\operatorname{div}}
+\newcommand{\Span}{\operatorname{span}}
+\newcommand{\diag}{\operatorname{diag}}
+
+\begin{document}
+\title{Rational Distances on Nonplanar Space Curves}
+\author{}
+\maketitle
+\thispagestyle{plain}
+
+\begin{abstract}
+Which algebraic curves in three-space contain infinitely many points at
+pairwise rational distances? For geometrically integral nonplanar real
+curves we prove that the possible projective degrees are exactly five and
+nine. Qiu's example realizes degree five. We give a degree-nine
+parametrization with rational coordinates at rational parameters.
+Using the even multiplicities in the argument of Zhang and Yang,
+we find two complex lines on the conformal quadric that control
+the degree. A pencil of squares bounds the number of points on each
+line. Specialization excludes exterior projection centers and extra
+points off the curve. The lifts have one real conformal type in each degree. We classify
+the possible choices of center and scale. We also prove a sharp cover
+bound of degree nine for sets meeting a curve infinitely often.
+\end{abstract}
+\begin{keywords}
+rational distance sets, space curves, conformal geometry, pencils of squares,
+Faltings' theorem
+\end{keywords}
+
+\section{The question and the answer}\label{sec:intro}
+
+A set of points is a \emph{rational-distance set} if the distance between
+every two of its points belongs to $\QQ$. The coordinates themselves can
+be arbitrary real numbers. In the plane, the only irreducible algebraic
+curves supporting an infinite such set are lines and circles
+\citep[Theorem~2.1]{SZ}. In three dimensions \citet[Section~5.2]{Qiu}
+gave a striking example in which even four coplanar points can be avoided.
+How much freedom does the passage to space allow?
+
+Throughout, $C$ is a geometrically integral affine algebraic curve over
+$\RR$ in Euclidean three-space. Write $d$ for the ordinary degree of its
+projective closure over $\CC$, and say that $C$ \emph{qualifies} if it
+contains an infinite rational-distance set in $C(\RR)$. In particular,
+we impose no condition on the other real points of $C$.
+
+\begin{theorem}\label{th:main}
+If $C$ is nonplanar and qualifies, then $d\in\{5,9\}$. Both degrees occur.
+Its conformal lift, the closure of
+$p\mapsto [1:p:\|p\|^2]$, is a smooth rational curve of degree $d+1$.
+It passes through the point at infinity of conformal space.
+\end{theorem}
+
+Degrees alone do not identify the curves. We will prove that there is
+one real conformal class in each of the two cases (Theorem~\ref{th:types}).
+Remembering which point is to be sent to infinity makes a difference.
+Up to Euclidean similarities there is one qualifying quintic.
+The qualifying curves of degree nine have similarity classes indexed
+by $\QQ_{\geq 0}\cup\{\infty\}$ (Theorem~\ref{th:moduli}).
+Even within a similarity class, scale matters.
+
+\begin{theorem}\label{th:extra}
+Let $S\subset C(\RR)$ be an infinite rational-distance set with $C$
+nonplanar. If $b\in\RR^3$ has rational distance to infinitely many
+members of $S$, then $b\in C(\RR)$. There is a real rational
+parametrization $p$ identifying $\RR$ with $C(\RR)$ such that
+every infinite rational-distance subset of $C(\RR)$ lies in $p(\QQ)$,
+which itself is a rational-distance set. In particular $p(\QQ)$ is the
+unique maximal infinite rational-distance set meeting $C$ infinitely often.
+\end{theorem}
+
+The example of degree nine can be tested with small numbers. Put
+\begin{align}
+ U(t)&=18t-2t^9,\qquad V(t)=12t^3(3-t^4),\notag\\
+ P(t)&=\frac{(9t-54t^5+t^9,\ U(t)+V(t),\ U(t)-V(t))}{9(1+t^4)^2}.
+ \label{eq:P}
+\end{align}
+The two points $P(0)=0$ and $P(1)=(-11,10,-2)/9$ are at distance $5/3$.
+The same phenomenon persists for every rational pair, since
+\begin{equation}\label{eq:chord}
+ \|P(s)-P(t)\|=
+ \frac{|s-t|\big((s^2+4st+t^2)^2+(3+s^2t^2)^2\big)}
+ {3(1+s^4)(1+t^4)} .
+\end{equation}
+Section~\ref{sec:models} checks that the image has degree nine, taking
+account of the possible covering degree over $\CC$.
+
+\paragraph{Why only two degrees?}
+A squared distance is a bilinear pairing after adjoining one extra
+coordinate and homogenizing. Fixing the first point gives a hyperplane
+section of the lifted curve. In the situation here every such section
+is twice a divisor. For a typical first point the support lies on two
+complex conjugate lines, with $e$ points on each and one point in common.
+If the lines were allowed to contain arbitrarily many points, the
+degree could grow. But the $e$ points on one line give $e$ squares in
+a single pencil. Their ratios would require at least $2^{e-1}$ sheets
+of a map having at most $2(e-1)$ sheets. This leaves $e=2,3$ after a
+small case is excluded. To get the ordinary degree one must still
+locate the center of projection. That step uses the same lines at
+special points, now with multiplicities.
+
+\paragraph{Scope and prior work.}
+We start with a curve. The problem of placing an arbitrary
+rational-distance set on curves is separate. Theorems~1.1 and 1.2
+of \citet{ZY} assume weak Bombieri--Lang for their general bounds.
+Their Proposition~4.2 applies unconditionally over $\QQ$ to sets
+already on curves, by \citet{Faltings}. The proof of that proposition
+supplies the evenness used here and takes square roots on low-genus
+covers. Their final circle example illustrates how such a map can
+have degree greater than one.
+We include the relevant argument to specify the descent on the original
+normalization. The quadric model also occurs in \citet{Ald},
+\citet{ZY} and \citet{Desai}. The line and circle in
+\citet[Remark~7.3]{Desai} form a reducible example. In Section~\ref{sec:cover} we
+deduce a sharp total degree bound of nine for sets meeting a curve
+infinitely often. The extension to arbitrary sufficiently large sets
+there uses the conditional result of Zhang and Yang.
+
+The new steps proposed here are the two-line and pencil arguments,
+the specialization at the projection center, the degree-nine
+realization in this setting, and the resulting geometric and arithmetic
+classification. The auxiliary cubic maps and the polynomial family
+that occur along the way have earlier sources in the monopole literature,
+as detailed in Section~\ref{sec:prior}. We make no priority claim for them.
+
+\input{models}
+\input{geometry}
+\input{projection}
+\input{types}
+\input{arithmetic}
+\input{inversion}
+\input{cover}
+\input{verification}
+\clearpage
+\input{references}
+\end{document}

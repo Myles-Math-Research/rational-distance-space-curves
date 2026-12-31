@@ -1,0 +1,8 @@
+__pycache__/
+*.olean
+*.ilean
+*.olean.private
+*.olean.server
+manuscript/jmlr2e.sty
+manuscript/.jmlr-*/
+.venv/

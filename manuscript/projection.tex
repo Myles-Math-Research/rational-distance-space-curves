@@ -1,0 +1,91 @@
+\section{Special lines, projection and extra points}\label{sec:projection}
+
+For $z\in\cQ$ let $H_z=B(z,X(\cdot))$ be its polar section,
+defined up to a scalar. It has degree $D$ and is nonzero. For
+$z=X(x)$ its divisor is even. The opposite behavior holds at every
+real exterior point.
+
+\begin{lemma}\label{lem:exterior}
+If $z\in\cQ(\RR)\setminus X(Y)$, the section $H_z$ has only simple
+zeros over $\CC$.
+\end{lemma}
+\begin{proof}
+At a multiple zero $a$, the point $z$ lies in
+$\PP(\langle X(a),X'(a)\rangle^\perp)$. This is a plane even at $a$,
+by Lemma~\ref{lem:embed}. Its quadric section consists of two lines
+through $X(a)$, possibly a double line. In fact the restricted form
+has $X(a)$ in its radical, and has rank at least one since a totally
+isotropic subspace in dimension five has dimension at most two.
+In particular the line $\ell$ joining $X(a)$ to $z$ occurs there.
+
+Here are details of specialization. On a complex disk at $a$ the planes
+vary holomorphically, and the equation modulo the vertex $X$ is a
+nonzero binary quadratic form. Each of its two roots at $a$, counted
+with multiplicity, is a limit of roots at general nearby parameters.
+The generic line counts and simplicity of Lemma~\ref{lem:two} hold
+on a Zariski open over $\CC$. Indeed all bad parameters were deleted
+by finite exclusions, and the numbers of roots on the two lines are
+locally constant up to interchange there, by simplicity. The open
+is connected and contains general real points.
+
+For a nearby such line $\ell_i$ tending to $\ell$, let $A_i$ be its
+degree-$e$ divisor of distinct parameters. Every $w_i\in\ell_i$ satisfies
+$\divs H_{w_i}\ge 2A_i$. This follows first for the $e$ points of
+the curve by squaring, and then by linearity using any two of them
+to span the line. Choose $w_i$ tending to $z$ and a subsequence with
+$A_i\to A$ in the compact symmetric power. Then
+\[
+       \deg A=e,\qquad X(\operatorname{supp} A)\subset\ell,
+       \qquad \divs H_z\ge 2A.
+\]
+Explicitly, write the same letters $A_i$ for binary forms giving
+these divisors. Take representatives of the three projective factors
+in $[H_{w_i}]=[A_i^2 B_i]$ with unit coefficient norm. After passing
+to a subsequence all three converge to nonzero forms $H,A,B$.
+Normalize the proportionality constants as a pair $(c_i,d_i)$ of
+unit norm satisfying $c_i H_{w_i}=d_i A_i^2 B_i$ and take a limit
+as well. In $cH=d A^2 B$ neither scalar can vanish since at least
+one is nonzero and binary forms have no zero divisors.
+Taking orders gives the asserted inequality even at colliding roots.
+Here $[H]=[H_z]$ by continuity and spanning.
+
+The line $\bar\ell$ is different from $\ell$ since $\cQ$ contains no
+real line. They intersect only in $z$. Conjugation gives a second
+divisor $2\bar A$ on disjoint support, as $z$ is exterior. This would
+give $D\ge4e$, contrary to $D=4e-2$.
+\end{proof}
+
+\paragraph{The arithmetic obstruction.}
+In the rational frame of Section~\ref{sec:square}, $Y\simeq\PP^1$
+over $\QQ$ since it has genus zero and a rational point. For a rational
+function on $Y$ that is a square at infinitely many rational points,
+there are at most four geometric places of odd order. Otherwise the
+normalized double cover is geometrically integral, and if there are
+$r$ such places its genus is $(r-2)/2>1$ by Riemann--Hurwitz. Infinitely
+many rational points lift away from the zeros and poles, contradicting
+Faltings' theorem.
+
+\paragraph{Conclusion of Theorem~\ref{th:main}.}
+Take an affine anchor $a$ from $S$ with its standard lift $z_a$.
+The rational function $H_{z_a}/H_o$ is squared distance to $a$.
+Its numerator has even divisor. If $o$ were exterior,
+Lemma~\ref{lem:exterior} would give $D=6$ or $10$ odd orders,
+including any coincident numerator zeros. This violates the
+arithmetic obstruction. Thus $o$ lies on the lift.
+
+Projection $[a:v:b]\mapsto[a:v]$ from $o$ has just one base point
+on $Y$, since $X$ embeds. Its base multiplicity is exactly one.
+In the chart $b=1$ the coordinates are $[q(v):v:1]$ with $v=0$
+at the center, and immersion gives at least one linear term in $v$.
+The projection is birational by the inverse on the affine chart.
+Hence $d=D-1=5$ or $9$. The examples in Section~\ref{sec:models}
+prove attainment.\hfill\BlackBox
+
+\paragraph{The first assertion of Theorem~\ref{th:extra}.}
+Use four anchors from the infinite subset at rational distance to $b$.
+Then $b$ and $z_b=[1:b:q(b)]$ are rational in the resulting frame.
+The denominator in $H_{z_b}/H_o$ now has even divisor. If $z_b$
+were exterior its numerator would have $D$ simple zeros, leading to
+the same contradiction. The affine part of $X(Y)$ is the graph of
+$q$ over $C$. Thus $b$ belongs to $C$. We shall prove the assertion
+about parameters in Section~\ref{sec:unit}.

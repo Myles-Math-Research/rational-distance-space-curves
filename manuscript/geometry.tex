@@ -1,0 +1,203 @@
+\section{From distances to a square on the normalization}\label{sec:square}
+
+\subsection{Rational coordinates and the quadric}
+
+Fix an infinite rational-distance set $S$ on $C$. Any infinite subset
+is Zariski dense, and hence contains four affinely independent points.
+Use one as origin and the three differences to the others as a basis.
+The Gram matrix $G$ is rational by polarization. Each point of $S$
+has rational inner products with the basis vectors, so its coordinates
+in this frame belong to $\QQ^3$. The same argument works for a point
+at rational distance from all four anchors. One may use a different
+affine basis drawn from $S$ since the transition is rational.
+
+In this frame $C$ is defined over $\QQ$. Indeed in each bounded degree,
+the polynomials vanishing on $S$ are the kernel of a matrix of
+evaluations with rational entries. Finitely many rows span the row
+space. Taking these kernels over all degrees gives descent, also after
+base change to $\CC$. Let $Y$ denote the smooth projective model.
+Away from finitely many exceptional points the lifts of $S$ give an
+infinite subset of $Y(\QQ)$.
+
+Set $q(v)=v^tGv$. On vectors in dimension five use
+\[
+ B((a,v,b),(a',v',b'))=ab'+a'b-2v^tGv',\qquad
+ \cQ=\{[w]\in\PP^4:B(w,w)=0\}.
+\]
+Let $o=[0:0:1]$ be the point at infinity. The lift
+$X:Y\to\cQ$ extends $p\mapsto [1:p:q(p)]$. It is birational onto
+its image by affine projection. With these representatives the pairing
+of two lifts is $q(p-p')$. Over $\RR$ the form has signature $(1,4)$,
+so two distinct real points of $\cQ$ are never orthogonal.
+
+The lifted image spans $\PP^4$. Otherwise the original curve lies
+in a plane or a sphere. In the spherical case invert with radius one
+about a point of $S$. Distances between the remaining points are
+divided by the product of their distances to that center, so are
+still rational. The new curve is planar and irreducible. It must be a
+line or a circle by \citet[Theorem~2.1]{SZ}. Inversion takes these back
+to lines or circles in space, contradicting nonplanarity.
+
+\subsection{Evenness and the line bundle}
+
+Write $\cL=X^*\cO(1)$ and $D=\deg\cL$. We use $B(X(s),X(t))$ as a
+section of $\cL\boxtimes\cL$ on $Y\times Y$. Neither an entire row nor
+an entire column vanishes, by spanning and nondegeneracy.
+We work geometrically over $\CC$ unless a field is specified.
+
+\begin{lemma}\label{lem:square}
+There is a line bundle $\cM$ of degree $m=D/2$ on $Y_{\CC}$, with
+$\cM^2\simeq\cL$, and a skew section $K$ of $\cM\boxtimes\cM$ such that
+\[
+ B(X(s),X(t))=K(s,t)^2 .
+\]
+Here $\cM^2$ denotes the tensor square. A general diagonal zero of $K$
+is simple.
+\end{lemma}
+\begin{proof}
+We give the argument for evenness from the proof of
+\citet[Proposition~4.2]{ZY}. Every component of the zero divisor
+dominates both factors. Its order equals the order of the affine
+squared distance function there, since passing to affine representatives
+only affects individual fibers. If a component has odd order, a general
+row cuts it transversely away from other components, with odd order
+in the restriction. The two projections from the normalized component
+are finite and separable. We may therefore choose five points of $S$
+as anchors giving five distinct odd-order points on $Y_{\CC}$, one per
+row. At each step only finitely many choices are forbidden.
+
+Adjoin the five square roots of the affine squared distances to these
+anchors. On the common open where the functions are units the cover is
+finite \'etale, and infinitely many rational points lift to rational
+points. A connected component with infinitely many rational points
+is geometrically integral, since it is smooth and has a rational point.
+On its smooth completion of degree $b$ over $Y$, ramification indices
+over each chosen point are even, by taking orders of the relevant
+square equation. Each contributes at least $b/2$ in total ramification.
+Riemann--Hurwitz gives $2g-2\ge -2b+5b/2>0$, contradicting
+\citet{Faltings}.
+
+For clarity we apply the line-bundle argument of
+\citet[Lemma~4.1]{ZY} directly to the polar section.
+Let $E$ be half its zero divisor and put $\cN=\cO(E)$.
+On every row the restriction of $\cN$ is a square root of $\cL$.
+The classes vary algebraically in a translate of the finite
+two-torsion subgroup of the Jacobian. The base is connected, so
+there is one common class $\cM$.
+Symmetry gives that same class on the columns. After tensoring by
+$(\cM\boxtimes\cM)^{-1}$ the resulting bundle is trivial on every row.
+It is pulled back from the base by the see-saw principle
+(equivalently, direct image is a line bundle and evaluation is an
+isomorphism by base change). Triviality on one column finishes the
+argument. The section with divisor $E$ now squares to the polar section
+up to a scalar, which can be absorbed over $\CC$.
+
+Interchanging the variables multiplies $K$ by a constant sign. At a
+general real affine point, a local real parametrization $p$ has
+$q(p')>0$. The squared distance has order two along the diagonal, so
+$K$ vanishes to first order there. The sign is therefore negative.
+\end{proof}
+
+This square is a section on the original normalization. To turn it
+into a rational formula for affine distances one must also control the
+two affine denominators. This is the role of the center $o$ below.
+
+\section{Two lines and a pencil of squares}\label{sec:pencil}
+
+Write $K_x=K(x,\cdot)$, using any trivialization at $x$.
+For a local representative of $X$ denote its derivative by $X'$.
+Conditions such as $B(X',X')\ne0$ are independent of the choices,
+since $B(X,X')=0$.
+
+\begin{lemma}\label{lem:two}
+At a general real $x$, the zeros of $K_x$ are simple and lie over two
+conjugate lines of $\cQ$ through $X(x)$. Each of these lines contains
+exactly $e$ distinct points of the lifted curve, including $X(x)$.
+Thus $m=2e-1$ and $D=4e-2$.
+\end{lemma}
+\begin{proof}
+Take $x$ so that $X(x)$ is smooth on the image and $B(X'(x),X'(x))\ne0$.
+We can and do require every zero $y$ of $K_x$ to satisfy the same
+conditions. The bad set is finite by birationality in characteristic
+zero and the real tangent calculation in Lemma~\ref{lem:square}.
+No column vanishes identically, so only finitely many rows meet the
+bad set at a zero.
+
+Both first derivatives of $B(X(x),X(y))$ vanish at a zero of $K$.
+Thus $X(y)$ lies on the quadric in
+$\PP(\langle X(x),X'(x)\rangle^\perp)$. This plane section is the
+union of two distinct conjugate lines through $X(x)$. Indeed the
+underlying three-space has radical $\langle X(x)\rangle$ and its
+two-dimensional quotient is definite over $\RR$. Conversely each
+curve point on those lines is a zero of the row.
+
+For $y\ne x$ in the row, the vectors $X(x),X(y)$ span a totally
+isotropic two-space $W$. Both tangent vectors belong to $W^\perp$
+and have nonzero norm. Their classes in the nondegenerate line
+$W^\perp/W$ pair nontrivially. The mixed derivative of the pairing
+is therefore nonzero. Differentiating $K^2$ at this zero gives
+$2K_s K_t\ne0$ in local frames. This proves simplicity off the
+diagonal. On the diagonal simplicity follows from the tangent norm.
+Conjugation exchanges the two lines and their point counts agree.
+The lines share only $X(x)$, which has a single preimage here.
+\end{proof}
+
+\begin{lemma}\label{lem:pencil}
+One has $e=2$ or $3$. In both cases $Y_{\CC}\simeq\PP^1$.
+\end{lemma}
+\begin{proof}
+If $e=1$, then $D=2$ and $\cL$ cannot carry the five independent
+coordinate sections. Otherwise select one of the lines and let
+$x_1,\ldots,x_e$ be the parameters of its points. The sections
+$K_{x_i}^2=B(X(x_i),X(\cdot))$ are distinct projectively in a pencil,
+because the map from the ambient vector space to sections by pairing
+with $X$ is injective. Each $K_{x_i}$ vanishes on the whole divisor
+$A=x_1+\cdots+x_e$, since the line is totally isotropic.
+Dividing out $A$ leaves sections $u_i$ of $\cM(-A)$ of degree $e-1$.
+
+Set $T=(u_2/u_1)^2$. It is nonconstant. The $e-1$ functions
+$(u_i/u_1)^2$ for $i\ge2$ are nonconstant linear polynomials in $T$
+with distinct roots, including the polynomial $T$ itself.
+Their square classes in $\CC(T)$ are independent by taking orders
+at those roots. Adjoining the square roots thus gives
+\begin{equation}\label{eq:tower}
+ 2^{e-1}\le [\CC(Y):\CC(T)]=\deg T\le 2(e-1).
+\end{equation}
+For the lower bound, in a quadratic step with $r^2$ in the smaller
+field, $(a+br)^2$ belongs to that field only if $ab=0$.
+Consequently an element becoming a square has class either trivial
+or that of $r^2$. Induction gives the claimed degree. The upper
+bound allows further common zeros. The inequality fails from $e=4$
+onward.
+
+If $e=2$, the ratio $u_2/u_1$ has degree one. If $e=3$, the squares
+satisfy a relation with three nonzero coefficients. The sections
+give a nonconstant map to a smooth plane conic after removal of
+any remaining base divisor. Its pulled-back hyperplane degree is
+at most two. A conic has degree two, so there is no remaining base
+divisor and the map has degree one. In particular the three sections
+are independent. Both cases give the asserted rationality.
+\end{proof}
+
+\begin{lemma}\label{lem:embed}
+The map $X$ is a closed embedding. The rows $K_x$ span all of
+$H^0(\PP^1,\cO(2e-1))$.
+\end{lemma}
+\begin{proof}
+On each of the two lines the $e$ sections before division are
+independent by Lemma~\ref{lem:pencil}. Their two spans intersect in
+dimension at most one. Every common section vanishes on the union of
+$2e-1$ distinct points, exhausting its degree. Thus the row span has
+dimension at least $2e-1$. This is the rank of a skew matrix, since
+evaluations span the dual of the complete section space. The rank is
+even and the ambient dimension is $2e$. Hence $x\mapsto[K_x]$ is a
+rational normal embedding, up to an invertible linear change.
+
+Projective squaring of binary forms is injective and has injective
+differential. Indeed $f^2$ determines the line of $f$, and $2fg$
+proportional to $f^2$ forces $g$ proportional to $f$. Therefore
+$x\mapsto[K_x^2]$ also separates points and tangent directions,
+the closed-immersion criterion for a smooth projective curve.
+This map is $X$ followed by the injective linear system of polar
+sections. This proves the claim, including at all exceptional parameters.
+\end{proof}

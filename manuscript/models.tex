@@ -1,0 +1,53 @@
+\section{Two explicit curves}\label{sec:models}
+
+For comparison with \eqref{eq:P} write
+\begin{equation}\label{eq:Q}
+ Q(t)=\frac{(10(t^4-10t^2+5),\ 4t(t^4-25),\ t(3t^4-50t^2+75))}
+ {25(1+t^2)^2}.
+\end{equation}
+This is Qiu's example. In \citet[(46)--(47)]{Qiu} put
+$t=c/s=(1-5u^2)/(2u)$. Then $c^2=t^2/(t^2+5)$ and
+$4c^2+1=5(t^2+1)/(t^2+5)$, which give \eqref{eq:Q} by substitution.
+The change from $u$ to $t$ has degree two. In the new parameter,
+\[
+ \|Q(s)-Q(t)\|=
+ \frac{|s-t|(s^2t^2+s^2+8st+t^2+25)}{5(1+s^2)(1+t^2)} .
+\]
+The factor in parentheses is $(st+5)^2+(s-t)^2$.
+
+Here is one way to verify the two distance identities. For either
+coordinate triple $A(t)/D(t)$ above use the following $N(t)$ and $W(s,t)$.
+\begin{align*}
+ N_P(t)&=t^2(t^4+9)^2,
+ & W_P(s,t)&=3\big((s^2+4st+t^2)^2+(3+s^2t^2)^2\big),\\
+ N_Q(t)&=t^6-10t^4+25t^2+100,
+ & W_Q(s,t)&=5\big((st+5)^2+(s-t)^2\big).
+\end{align*}
+Expansion gives $A\cdot A=DN$ and
+\begin{equation}\label{eq:polarcheck}
+ N(s)D(t)+D(s)N(t)-2A(s)\cdot A(t)=(s-t)^2W(s,t)^2 .
+\end{equation}
+Division by $D(s)D(t)$ proves the formulas. Both factors $W$ are
+strictly positive for real arguments. Each curve thus contains an
+injective image of $\QQ$ with rational distances. The determinants of
+the three columns obtained by subtracting the point at $0$ from those
+at $1,2,3$ are $-890240/1457427$ for $P$ and $-44352/78125$ for $Q$.
+
+\paragraph{Image degrees.}
+We use the standard degree and function-field formulas for curves
+\citep{Stacks}.
+Homogenize $[D:A]$ to degree nine for $P$ and five for $Q$.
+In each case at least one numerator retains its top term at infinity.
+At $t^4=-1$ we have $U(t)=16t\ne0$, and at $t^2=-1$ the first
+numerator of $Q$ is $160$. Thus there are no base points.
+Each image is geometrically integral. If the generic degree onto the
+image is $f$, then $f$ times its degree equals the degree of this
+base-point-free system. On the other hand the function $\|A/D\|^2=N/D$
+factors through the image. Its degree on $\PP^1$ is ten or six,
+respectively, since $N$ stays nonzero at the finite roots of $D$.
+The tower law gives $f\mid 10$ and $f\mid 9$ in the first case,
+$f\mid 6$ and $f\mid 5$ in the second. Thus $f=1$ in both.
+The smooth source $\PP^1$ is the normalization of each projective
+image. Homogenizing $[D:A:N]$ similarly gives lift degrees ten and
+six. This argument also explains why real injectivity alone would
+not certify the degrees.

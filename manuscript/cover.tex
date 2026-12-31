@@ -1,0 +1,79 @@
+\section{A sharp bound for sets meeting a curve infinitely often}\label{sec:cover}
+
+Here the set may have points away from the initial curve. A
+\emph{generalized circle} means a line or an ordinary circle.
+
+\begin{corollary}\label{cor:cover}
+Suppose a rational-distance set $S$ in $\RR^3$ meets an algebraic
+curve in infinitely many points. Then either
+\begin{enumerate}
+\item $S$ is contained in at most three generalized circles of total
+degree at most five, or
+\item $S$ is contained in the canonical set $p(\QQ)$ of
+Theorem~\ref{th:extra} on a single curve of degree five or nine.
+\end{enumerate}
+In particular the sharp bound on the total degree needed to cover
+such sets by curves is nine.
+\end{corollary}
+
+\begin{proof}
+Choose an irreducible complex component containing infinitely many
+points of $S$. It equals its conjugate by infinite intersection, so
+it descends to $\RR$. In the nonplanar case apply
+Theorem~\ref{th:extra} to that infinite subset and then to each
+remaining point of $S$. In the planar case the component is a line
+or circle by \citet[Theorem~2.1]{SZ}.
+
+For clarity we give the short spatial version of the planar line
+argument of \citet[Section~4]{SZ}. See also
+\citet[Theorem~1.4(a)]{Bernhard} for the two-set version in the plane.
+Suppose infinitely many points are on a line. Use arclength $t$
+on the line, with one of these points at zero. All line parameters
+in the set are rational. An off-line point has squared distance
+\[
+             (t-a)^2+b
+\]
+to the running point, where $a$ is its foot coordinate and $b>0$
+its squared height. Rational values at two distinct rational parameters
+give $a,b\in\QQ$. Each pair $(a,b)$ specifies a transverse circle.
+Different pairs give disjoint pairs of nonreal roots by conjugation.
+If three different pairs occurred, the product of their quadratics
+would have six simple zeros and be a square at infinitely many
+rational parameters. This contradicts the arithmetic obstruction in
+Section~\ref{sec:projection}. Thus a line and at most two circles suffice.
+
+For a circle invert at a member of $S$ on it, with unit radius.
+The image of the circle is a line missing the inversion center.
+Adjoin the center to the transformed set, which preserves rationality of
+distances by reciprocation. One of the at most two transverse
+circles now passes through the center. Invert back. The line returns
+to the original circle, including the initially removed point after
+closure. The transverse circle through the center becomes a line, and
+there is at most one further circle. The total degree is at most five.
+
+Finally a finite union of curves covering $P(\QQ)$ must contain its
+irreducible closure, of degree nine. This proves sharpness.
+\end{proof}
+
+\paragraph{A conditional consequence for large sets.}
+Assume the weak Bombieri--Lang hypothesis over number fields as in
+\citet[Theorem~1.1]{ZY}, and use their covering and extension theorem.
+Then Corollary~\ref{cor:cover} applies to every infinite
+rational-distance set in $\RR^3$ and its two alternatives also cover
+every sufficiently large finite one. Indeed the former meets one of
+finitely many curves infinitely often, and the latter extends to
+such an infinite set. The threshold on cardinality here is ineffective.
+The degree bound nine is sharp even for arbitrarily large finite
+sets. By B\'ezout, a union of total degree at most eight meets the
+nonic in at most $72$ points. For space curves the intersection bound
+follows, for instance, by general plane projection separating the
+finitely many intersection points and keeping the components distinct.
+
+In particular, under the same hypothesis every sufficiently large
+rational-distance set with no four coplanar points lies on a
+\emph{unique} qualifying nonplanar curve. Take more than $\max\{B(3),81\}$
+points, with $B(3)$ from \citet{ZY}. The first alternative allows at
+most nine such points, and two distinct curves of the second kind
+share at most $81$. The conditional step concerns only
+the availability of an initial curve or extension. Theorems~\ref{th:main}
+and~\ref{th:extra} and Corollary~\ref{cor:cover} are unconditional.

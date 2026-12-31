@@ -1,0 +1,90 @@
+\section{Verification and limitations}\label{sec:verification}
+
+The proofs above use ordinary algebraic geometry and Faltings' theorem.
+Selected steps have also been checked with Lean 4.33.1. The accompanying
+source directory gives the exact statements and dependencies. Its
+\texttt{Acceptance} module checks the solutions against separate
+specifications. We describe the scope here so the mathematical argument
+can be read independently of the code.
+
+\paragraph{An independent degree test.}
+For each displayed parametrization the formal check proves absence of
+homogeneous base points and computes the maximum number of distinct
+projective image points on a proper hyperplane section. It works over
+every characteristic-zero field in which square roots exist. The usual
+identification of this maximum over $\CC$ with the degree of the
+projective curve uses closedness of the image of $\PP^1$ and a general
+transverse hyperplane. These geometric facts are external to the code.
+
+For the upper bounds, one pulls a linear equation back to a polynomial,
+losing its leading coefficient when the parameter at infinity counts.
+For the lower bounds the following particular hyperplanes suffice.
+Writing spatial coordinates as $X_1,X_2,X_3$, intersect $P$ with
+$X_1=0$. For $t\ne 0$ put $r=t^4$. The equation is
+$r^2-54r+9=0$. At the eight nonzero parameters,
+\[
+  16(X_2+X_3)=t(47-r),\qquad
+  \big(t(47-r)\big)^4=512(1575-25r).
+\]
+The fourth power is nonzero and recovers $r$, which in turn gives $t$.
+For $Q$ use $X_2=0$, giving $0$ and the four parameters with
+$r=t^2$, $r^2=25$. At the latter,
+$9X_3=t(4-r)$ and $\big(t(4-r)\big)^2=41r-200$ give the same
+separation. The code also checks rational nonnegative distance
+witnesses, injectivity and the two determinants.
+
+\paragraph{The two equality cases in \eqref{eq:tower}.}
+Suppress the constant factors in the two kernels, taking
+$K(x,t)=(x-t)H(x,t)$ with $H$ the parenthesized factor in the
+chord numerator. For the quintic use the row at $0$ and the
+other point $5i$ on one line. Dividing the two rows by
+$t(t-5i)$ leaves $-(t+5i)$ and $24t-40i$. Thus $T$ has degree two.
+For the nonic let $w^2=3i$. The three points with parameters
+$0,w,-w$ are collinear on the lift since their last coordinates
+vanish and the spatial entries are odd. Dividing the three rows by
+$t(t^2-w^2)$ gives
+\[
+ u_1=-(t^2+w^2),\qquad
+ u_2=8(t^2-2wt-w^2),\qquad u_3=8(t^2+2wt-w^2).
+\]
+Now $u_2^2+u_3^2=128u_1^2$ and $u_1,u_2$ are coprime.
+The two squares after division by $u_1^2$ are $T$ and $128-T$.
+Here $T$ has degree four. Thus both inequalities are attained
+in both cases.
+
+\paragraph{The conditional reduction.}
+The statement \texttt{Spectrum.Check.spectrumFromFamilies} starts with
+the local pairing and derivative equations in a Witt basis, the
+conjugate counts, the section degrees and dimension bound, and simple
+valuation marks for the pencil. It proves the two-line split and
+simplicity in these coordinates, the count of a row, independence by
+parity, and the quadratic tower bound. Given ramification and
+specialization data and the base orders for projection, it forces the
+center onto the image and recovers the two degree pairs. In particular
+it checks the order bound at a collision from a multiplicative
+specialization of the factorization with normalized scalars.
+It derives the odd-place bound from signed orders, ramification
+indices and a genus bound. The same steps exclude extra points.
+Separate checks cover the coefficient identities in
+Lemma~\ref{lem:apolar}, the cubic trace and eigenvalue calculations,
+descent of a monic square root by convolution, recovery of the
+parameters from \eqref{eq:h}, and the bound of two transverse
+circles given the four-place bound.
+
+The passage from an arbitrary curve to those data remains a paper
+argument. This includes the use of the planar theorem, the arithmetic
+and Picard arguments, the global linear systems, the existence of the
+specialized divisors and the geometric use of immersion. The conformal
+and marked classifications are also paper proofs, with exact symbolic
+checks of the displayed matrices. No end-to-end formal proof of the
+classification is claimed.
+
+\paragraph{Provenance and disclosure.}
+The project was initiated and directed by a human researcher.
+OpenAI Codex performed the mathematical development, literature
+searches, writing, implementation and internal checks, including
+the preliminary work on the degree-nine example. The checks are
+internal and the manuscript has not been peer reviewed.
+The original text is made available under
+\href{https://creativecommons.org/licenses/by/4.0/}{CC BY 4.0}
+to the extent rights are held. Third-party works retain their own terms.

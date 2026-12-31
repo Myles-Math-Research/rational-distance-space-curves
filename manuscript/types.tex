@@ -1,0 +1,204 @@
+\section{The two conformal models}\label{sec:types}
+
+We now determine the lift up to a real projective transformation preserving
+the conformal quadric. In Euclidean coordinates this is the usual
+M\"obius group, allowing reflections. We will only need its projective
+description. The stabilizer of $o$ acts by similarities. Indeed, under
+a linear similitude fixing the line $o$ the first coordinate is multiplied
+by a constant, by pairing with $o$. The distance formula therefore scales
+by a constant. Conversely Euclidean similarities act projectively on the
+lift, as follows by expanding the translated quadratic form.
+
+\begin{theorem}\label{th:types}
+Over $\RR$ the degree-six lift is conformally equivalent to the lift
+of $Q$, and the degree-ten lift to the lift of $P$.
+\end{theorem}
+
+Choose real homogeneous coordinates on $Y=\PP^1$. Use the letter $X$
+also for a lift by five binary forms of degree $D$ with no common zero.
+The polynomial $B(X(s),X(t))$ is a real scalar times a square over
+$\RR$. Indeed its complex square root is determined up to sign and can
+be made real up to a scalar. The scalar is positive, since near a
+real affine diagonal point the two denominators have the same sign.
+Hence we can take $K$ real. In an affine parameter write
+\[
+       K(x,y)=(x-y)F(x,y).
+\]
+The homogeneous meaning of $x-y$ is the determinant of two parameter
+vectors. The form $F$ is symmetric of bidegree $(2e-2,2e-2)$.
+It has no real zero on $\PP^1(\RR)^2$. Off the diagonal this follows
+from real signature and injectivity. On the diagonal, the tangent to
+the real quadric has definite norm modulo its vertex, and $X$ is immersive.
+
+Two such $K$'s differing by a real projective change of parameter and
+a nonzero scalar yield conformally equivalent lifts. In fact the matrix
+of coefficients of $K^2$ is $A^t B A$ for the five-row matrix $A$ of
+the lift. It has rank five and kernel $\ker A$, by spanning. Equality
+of these Gram matrices after rescaling gives an isometry on the quotient
+by this kernel. Conversely a conformal equivalence gives precisely such
+a change, since the parametrizations are embeddings and the coordinate
+forms have no common factor.
+
+\subsection{Labelling the lines}
+
+Over $\CC(x)$ the two lines from Lemma~\ref{lem:two} can be distinguished
+rationally. To see this, take a hyperbolic pair containing $X$ and take
+its three-dimensional orthogonal complement. The determinant of the
+form there is a square up to a nonzero complex constant, by change of
+basis. The projection of $X'$ to this complement has norm
+\[
+           B(X',X')=-2 F(x,x)^2,
+\]
+by taking the mixed derivative at the diagonal. Removing this vector
+leaves a binary form of square discriminant. It splits over $\CC(x)$.
+Conjugation interchanges the two resulting rational line maps, since
+their values at a general real parameter are conjugate and distinct.
+Call them $\ell_+$ and $\ell_-$. We use both labels at each point,
+without assuming that the label of a line is the same at its other points.
+
+\subsection{Two points per line}
+
+For $e=2$, each label specifies a unique other point. It varies
+rationally, since it is uniquely determined over the generic field
+in characteristic zero. We obtain two graphs $y=f(x),y=g(x)$
+interchanged by conjugation. Neither function is constant since a
+column cannot vanish identically. A graph of degree $k$ in the map
+has bidegree $(k,1)$. Since $F$ has bidegree $(2,2)$, both functions
+are M\"obius maps. Transposition preserves the union of graphs, so
+either both are involutions or $g=f^{-1}$.
+
+Suppose both are involutions. They have no common fixed point.
+Otherwise conjugation would give a second one, since $F(x,x)$ never
+vanishes for real $x$. Two nonidentity involutions with the same two
+fixed points agree. Now $fg$ has two distinct fixed points, for if it
+had a unique fixed point, conjugation of $fg$ to its inverse by $f$
+and by $g$ would make this a common fixed point. Both involutions
+exchange the two fixed points, as fixing either would again give a
+common fixed point. Sending them to $0,\infty$ over $\CC$
+therefore gives
+\[
+ K=(x-y)\big((xy)^2+cxy+h\big),\qquad h\ne0,
+\]
+up to a scalar. In the coefficient matrix of $K^2$ the even and odd
+powers are in separate blocks. The even block has determinant $h^4$
+and the submatrix with indices $1,5$ has determinant $4h^2$.
+This contradicts rank five.
+
+It follows that $\bar f=g=f^{-1}$. Its fixed points form a conjugate
+nonreal pair, since the fixed set is conjugation invariant and has
+no real point. By a real change of coordinate and the usual Cayley
+map we may use a complex coordinate in which the fixed points are
+$0,\infty$ and the real structure is $x\mapsto1/\bar x$.
+Then $f(x)=\lambda x$ with $\lambda$ real, by the inverse relation.
+Put $a=\lambda+\lambda^{-1}$. Up to scale,
+$K=(x-y)(x^2-axy+y^2)$. The matrix of $K^2$ has entries only on the
+antidiagonal. They are
+\[
+ 1,\quad -2(a+1),\quad (a+1)(a+3),\quad -2((a+1)^2+1)
+\]
+followed by the first three in reverse order. Rank five forces $a=-3$.
+This determines one real type since the same Cayley coordinate can be
+used after a real change on each source. Rotations in that coordinate
+act transitively on the real parameter circle and preserve the kernel
+up to scale. There is thus only one marked type up to similarity.
+
+\subsection{Three points per line}
+
+For $e=3$ the maps $\ell_+,\ell_-$ to the space of lines have distinct
+image curves. Indeed, a general line in either image contains three
+points of $X$, and at each of them it occurs under exactly one label.
+For the latter assertion, use the vanishing of both first derivatives
+for any pair on the line. All three points are general, since any
+fixed bad point would lie on lines through only finitely many possible
+other points, by its nonzero polar section. If both images agreed,
+the two maps would have equal degrees by conjugation, with sum three.
+
+By L\"uroth's theorem the normalizations of the two image curves are
+projective lines. The two labels therefore give conjugate maps
+$f,g:\PP^1\to\PP^1$ of degree three, after conjugate choices of target
+coordinate. The three members of a general fiber of either map give
+exactly the three points on the corresponding line. For coprime binary
+cubics $p,q$ presenting $f$, put
+\[
+ A_f(x,y)=\frac{p(x)q(y)-p(y)q(x)}{x-y}
+         =v(x)^t A v(y),\qquad v(x)=(1,x,x^2)^t .
+\]
+The matrix $A$ is symmetric. The residual roots of the two fibers through
+a general $x$ exhaust the roots of $F(x,\cdot)$ and are distinct.
+Both forms have the same bidegree and no fiber component, so up to scale
+\begin{equation}\label{eq:bezout}
+          F=A_f A_g,\qquad A_g(x,y)=v(x)^t\bar A v(y).
+\end{equation}
+For a general fiber $x_1,x_2,x_3$ of $f$, the matrix of $A$ in the
+basis $v(x_i)$ is diagonal with nonzero entries (the fiber is
+unramified). Thus $A$ is invertible.
+
+\begin{lemma}\label{lem:apolar}
+With $J=\left(\begin{smallmatrix}0&0&-2\\0&1&0\\-2&0&0\end{smallmatrix}\right)$,
+one has $\bar A J\bar A\propto A$.
+\end{lemma}
+\begin{proof}
+In the three sections $K(x_i,y)$ the common cubic factor is the
+equation of the fiber. The remaining binary quadratics have coefficient
+vectors $\bar A v(x_i)$ up to nonzero factors. Their squares satisfy
+a linear relation with three nonzero coefficients. Write $U$ for the
+matrix of the three row vectors and $\Lambda$ for the diagonal matrix
+of the coefficients. The identity
+$v(y)^t U^t\Lambda U v(y)=0$ gives
+$U^t\Lambda U\propto J^{-1}$, the equation of the parameter conic.
+Inverting gives $U J U^t\propto\Lambda^{-1}$. Thus
+$v(x_i)^t\bar A J\bar A v(x_j)=0$ for $i\ne j$.
+Vary the fiber. For general $x$ the two simple residual roots of
+$A_f(x,\cdot)$ are also roots for the displayed bilinear form.
+The bidegree is the same and $A_f$ has no fiber component.
+In detail, the two binary quadratics in $y$ are proportional over
+$\CC(x)$. A pole in the proportionality factor would give a fiber
+component of $A_f$. Since the degrees in $x$ agree, this factor is
+constant, even for a reducible correspondence.
+\end{proof}
+
+Set $L=JA$. Conjugating the lemma gives $\bar L\propto L^2$,
+whence $L^3$ is a nonzero scalar matrix.
+For $A=\left(\begin{smallmatrix}a&b&c\\b&d&e\\c&e&h\end{smallmatrix}\right)$
+the Pl\"ucker relation for the coefficients of $(x-y)A_f$ is
+$ah-be+c(d-c)=0$. Directly,
+\[
+     \tr(L^2)-(\tr L)^2=8\big(ah-be+c(d-c)\big)=0.
+\]
+Thus $\tr(L^{-1})=0$. Rescale $A$ so $L^3=I$. The eigenvalues are
+then $1,\omega,\omega^2$, each once, where $\omega$ is a primitive
+cube root of unity. Indeed the inverse eigenvalues sum to zero.
+Also $\bar L=\xi L^{-1}$ with $\xi^3=1$ and $\bar\xi=\xi$ by
+conjugating twice. Therefore $\xi=1$.
+
+The three eigenspaces are individually invariant under conjugation
+and mutually orthogonal for the form $J^{-1}$, for which $L$ is
+self-adjoint. They are nondegenerate real lines after descent, one
+negative and two positive. Multiplying $L$ by a cube root of unity
+makes the eigenvalue on the negative-norm line equal to $1$. An isometry of $J^{-1}$ now identifies any two such labelled
+frames. Projectively it preserves the conic $[v(x)]$, so it is induced
+by a real change of parameter. More explicitly, the change of basis $R$
+acts on $A$ by congruence $R^t A R$, and on $L$ by similarity up to
+scalar because $R^t J^{-1}R\propto J^{-1}$. This proves uniqueness
+over $\RR$. The two models of Section~\ref{sec:models} provide existence
+in the respective degrees, completing Theorem~\ref{th:types}.
+
+\subsection{The older cubic maps and spectral curves}\label{sec:prior}
+
+In the parameter $x=t/3^{1/4}$ for $P$, the residual factor up to scale
+is
+\begin{align}
+ F_0(x,y)&=(x^2+4xy+y^2)^2+3(1+x^2y^2)^2\notag\\
+ &=(x-y)^4+3\big(x^4y^4+6x^2y^2+4xy(x^2+y^2)+1\big).
+ \label{eq:Fzero}
+\end{align}
+The cubic in \citet[(3.6)--(3.8)]{HMS} at their parameter $i$ is
+$p/q$ with $p=i\sqrt3\,x^2-1$ and $q=x(x^2-i\sqrt3)$.
+Its divided difference above is
+$x^2+4xy+y^2-i\sqrt3(1+x^2y^2)$. The product with its coefficient
+conjugate is exactly $F_0$. The second line of \eqref{eq:Fzero} is
+also the member $\alpha=3$ of \citet[(61)]{NR}, outside their
+stated range $0<\alpha<1$ for that monopole family. These identities
+locate the prior algebraic objects. The use of the product as a
+rank-five squared distance pairing and its necessity in this
+classification are the points at issue here.
